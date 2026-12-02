@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.osm.pbf
+__pycache__/
+
+/source-district-world/
+/evidence/*
+!/evidence/municipality-*.png
+.env
+.env.*
